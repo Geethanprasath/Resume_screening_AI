@@ -1,0 +1,28 @@
+AI Engineer Intern
+
+We are looking for an AI Engineer Intern with knowledge of Python, Machine Learning,
+Natural Language Processing, Generative AI, LangChain, RAG, FastAPI, SQL, Git,
+Docker, Kubernetes, and Cloud Deployment.
+
+Responsibilities:
+- Develop AI and machine learning applications using Python.
+- Build and maintain RAG-based applications.
+- Work with LLMs and Generative AI technologies.
+- Develop backend APIs using FastAPI.
+- Work with SQL databases.
+- Use Git and Docker for development and deployment.
+- Learn and work with Kubernetes and cloud platforms.
+
+Requirements:
+- Python programming
+- Machine Learning
+- Natural Language Processing
+- Generative AI
+- LangChain
+- RAG
+- FastAPI
+- SQL
+- Git
+- Docker
+- Kubernetes
+- Cloud Deployment
